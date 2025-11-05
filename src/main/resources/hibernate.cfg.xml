@@ -1,0 +1,19 @@
+<hibernate-configuration>
+    <session-factory>
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/lift_hibernate</property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password">123456</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Enable DDL operations -->
+        <property name="hibernate.hbm2ddl.auto">create</property>
+
+        <!-- Entity mapping -->
+        <mapping class="com.example.hibernate.entity.Building"/>
+        <mapping class="com.example.hibernate.entity.Lift"/>
+        <mapping class="com.example.hibernate.entity.LiftBrand"/>
+        <mapping class="com.example.hibernate.entity.LiftRequest"/>
+    </session-factory>
+</hibernate-configuration>
